@@ -209,12 +209,12 @@ ___TEMPLATE_PARAMETERS___
               {
                 "type": "REGEX",
                 "args": [
-                  "^([a-zA-Z]{2}(-[0-9]{2})?(, ?)?)+$"
+                  "^(([a-zA-Z]{2}(-[0-9]{2})?|[cC][aA]-[a-zA-Z]{2})(, ?)?)+$"
                 ],
-                "errorMessage": "Must be a region ISO code, for example: \"us-06\" or \"gb\""
+                "errorMessage": "Must be a region ISO code, for example: \"us-06\", \"ca-qc\" or \"gb\""
               }
             ],
-            "valueHint": "DE, DK, AT, US-06"
+            "valueHint": "DE, DK, US-06, CA-QC"
           },
           {
             "defaultValue": "",
@@ -1036,6 +1036,9 @@ scenarios: []
 
 
 ___NOTES___
+Cookiebot CMP Tag v2.13
+* Allow Canadian province codes (e.g. CA-QC) in the Geo Region field
+
 Cookiebot CMP Tag v2.12.7
 * (No template update, only meta-data): Update Cookiebot vendor details
 
